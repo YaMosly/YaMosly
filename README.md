@@ -1,6 +1,3 @@
-<p>
-  <img src="./profile-header.svg" width="100%" alt="Gleb Konshin - ML Engineer / ML PM. LLMs, AI agents and RAG." />
-</p>
 
 [LinkedIn](https://www.linkedin.com/in/konshingleb/) · [Repositories](https://github.com/YaMosly?tab=repositories)
 
